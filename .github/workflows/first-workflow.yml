@@ -18,12 +18,12 @@ jobs:
       - name: Run Tests
         run: echo "Running tests..."
   
-  security:
-    runs-on: ubuntu-latest
-    needs: test
-    steps:
-      - name: Run Security Checks
-        run: echo "Running security checks..."
+  # security:
+  #   runs-on: ubuntu-latest
+  #   needs: test
+  #   steps:
+  #     - name: Run Security Checks
+  #       run: echo "Running security checks..."
 
   deploy:
     runs-on: ubuntu-latest
